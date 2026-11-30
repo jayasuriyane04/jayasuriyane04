@@ -1,252 +1,195 @@
-
-<!-- ============================================================ -->
-<!--                  M. JAYASURIYANE / GITHUB                     -->
-<!-- ============================================================ -->
+<!-- ================================================================ -->
+<!--                    M. JAYASURIYANE · GITHUB                      -->
+<!-- ================================================================ -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111111,50:303030,100:555555&text=M.%20JAYASURIYANE&fontColor=ffffff&fontSize=43&fontAlignY=38&desc=Developer%20%2F%20Builder%20%2F%20Founder&descAlignY=59&descSize=16&animation=fadeIn" width="100%" alt="M. Jayasuriyane" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0f0c29,45:302b63,100:7f5af0&text=M.%20JAYASURIYANE&fontColor=ffffff&fontSize=46&fontAlignY=36&desc=AI%20Engineer%20%C2%B7%20Software%20Developer%20%C2%B7%20Founder&descAlignY=58&descSize=17&animation=fadeIn" width="100%" alt="M. Jayasuriyane" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=3200&pause=1100&color=7F5AF0&center=true&vCenter=true&width=640&lines=Building+reliable+AI+systems+end+to+end.;Local+LLMs+%C2%B7+RAG+%C2%B7+Agents+%C2%B7+Voice;Deterministic+code+first.+Models+second.;Currently+building+Intuvora" alt="Typing introduction" />
 
 <br/>
 
-### I turn curiosity into code, and code into things that matter.
-
-<sub>SOFTWARE ENGINEERING &nbsp;·&nbsp; ARTIFICIAL INTELLIGENCE &nbsp;·&nbsp; ENTREPRENEURSHIP</sub>
-
-<br/><br/>
-
-<a href="https://intuvora.in">
-  <img src="https://img.shields.io/badge/INTUVORA-FOUNDER-171717?style=for-the-badge&labelColor=171717&color=555555" alt="Founder of Intuvora"/>
-</a>
-<a href="https://github.com/jayasuriyane04">
-  <img src="https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-171717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-
-<br/><br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=15&duration=3500&pause=1300&color=888888&center=true&vCenter=true&width=600&lines=Building+at+the+intersection+of+AI+and+software.;From+embedded+systems+to+intelligent+products.;Always+learning.+Always+building.;Currently+building+Intuvora." alt="Animated introduction" />
+<a href="https://jayasuriyane-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/jayasuriyane"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://intuvora.in"><img src="https://img.shields.io/badge/Intuvora-Founder-2CB67D?style=for-the-badge&logo=rocket&logoColor=white" alt="Founder of Intuvora"/></a>
+<img src="https://komarev.com/ghpvc/?username=jayasuriyane04&style=for-the-badge&color=302b63&label=Profile+Views" alt="Profile views"/>
 
 </div>
 
 <br/>
 
----
+## About me
 
-### `01 / ABOUT`
+<img align="right" width="300" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayasuriyane04&layout=compact&hide_border=true&theme=tokyonight&langs_count=6&card_width=300" alt="Top languages"/>
 
-I'm **Jayasuriyane**, a Computer Science undergraduate at the **National Institute of Technology Puducherry** and the **Founder of [Intuvora](https://intuvora.in)**.
+I'm **Jayasuriyane**, a Computer Science undergraduate at **NIT Puducherry** <sub>(B.Tech, 2029)</sub> and the founder of **[Intuvora](https://intuvora.in)**.
 
-I build things at the intersection of **software engineering, artificial intelligence, and product development**.
+I build AI systems end to end, from models and backends to interfaces and the safeguards that make them reliable.
 
-From experimenting with embedded systems to developing AI-powered applications, I'm interested in understanding how technology works and turning ideas into useful products.
+- Building **[LOKI](https://github.com/jayasuriyane04/loki)**, a fully local voice-first AI assistant
+- Building **[VoiceLayer](https://github.com/jayasuriyane04/sdk-toolkit)**, a secure voice-action SDK
+- Developing **[FlagForge](https://github.com/jayasuriyane04/FlagForge)**, an autonomous CTF solver
+- Open-source contributor, **GSSoC 2026**
+- Vice President, Dark Knights Chess Club
 
-I enjoy building from scratch, solving interesting problems, and learning through experimentation.
+> *Deterministic code does the real work; models assist, they don't improvise.*
 
-> Less about collecting technologies. More about building with them.
+<br clear="right"/>
 
-<br/>
-
----
-
-### `02 / SELECTED WORK`
-
-<div align="center">
-
-#### A few things I've been building.
-
-</div>
+## Featured work
 
 <table>
 <tr>
-<td width="50%" valign="top">
+<td colspan="2">
 
-### 01 — TARKA
+### LOKI · Voice-first personal AI assistant
+<sub>**AI AGENTS · RAG · SPEECH · FULL STACK**</sub>
 
-**AI / EDTECH / FULL STACK**
+A fully local, privacy-first assistant you can talk to. It remembers, reads your documents and uses tools, all on your own machine.
 
-An AI-powered learning platform exploring how intelligent software can make education more personalized, interactive, and accessible.
+- Real-time voice with faster-whisper on GPU and Kokoro TTS over WebSockets
+- RAG over your files: pgvector embeddings, cross-encoder reranking and **cited answers**
+- LangGraph agent with **29 tools** and human-in-the-loop approval for sensitive actions
+- Tracing, an analytics dashboard, offline eval suites and Docker deployment
 
-**Focus**
-- AI-powered learning experiences
-- Full-stack application development
-- Educational technology
-
-<a href="https://github.com/jayasuriyane04/tarka-v2">
-  <img src="https://img.shields.io/badge/EXPLORE_PROJECT-181818?style=for-the-badge&logo=github&logoColor=white" alt="Explore Tarka"/>
-</a>
-
-</td>
-<td width="50%" valign="top">
-
-### 02 — CERTIFAI
-
-**MACHINE LEARNING / EXPLAINABLE AI**
-
-A physics-informed machine learning system exploring electromagnetic compatibility risks through interpretable AI and simulation-based analysis.
-
-**Focus**
-- XGBoost and SHAP
-- Explainable predictions
-- Engineering risk assessment
-
-<a href="https://github.com/jayasuriyane04/CertifAI">
-  <img src="https://img.shields.io/badge/EXPLORE_PROJECT-181818?style=for-the-badge&logo=github&logoColor=white" alt="Explore CertifAI"/>
-</a>
+<img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white"/> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/pgvector-4169E1?style=flat-square&logo=postgresql&logoColor=white"/> <img src="https://img.shields.io/badge/Ollama-111111?style=flat-square&logo=ollama&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
+&nbsp;&nbsp;<a href="https://github.com/jayasuriyane04/loki"><b>View repo →</b></a>
 
 </td>
 </tr>
-
 <tr>
 <td width="50%" valign="top">
 
-### 03 — TINYWAKE
+### VoiceLayer SDK
+<sub>**TYPESCRIPT · SDK · SECURITY**</sub>
 
-**EDGE AI / EMBEDDED SYSTEMS**
+*The model suggests. Your app decides. The user approves.*
 
-A hybrid edge-cloud voice activation system exploring efficient keyword detection on low-power hardware.
+A framework-independent SDK for voice-controlled app actions. Policy runs before every handler, and sensitive actions need a **signed, single-use grant**.
 
-**Focus**
-- ESP32 and I2S audio
-- Keyword spotting
-- Edge-cloud speech processing
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white"/> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white"/> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white"/>
 
-<a href="https://github.com/jayasuriyane04/tinywake-f1">
-  <img src="https://img.shields.io/badge/EXPLORE_PROJECT-181818?style=for-the-badge&logo=github&logoColor=white" alt="Explore TinyWake"/>
-</a>
+<a href="https://github.com/jayasuriyane04/sdk-toolkit"><b>View repo →</b></a>
 
 </td>
 <td width="50%" valign="top">
 
-### 04 — VYOMRAKSH
+### FlagForge
+<sub>**PYTHON · MULTI-AGENT · CYBERSECURITY**</sub>
 
-**SPACE TECHNOLOGY / DATA SYSTEMS**
+*Flags are never fabricated.*
 
-A space situational awareness project exploring orbital debris monitoring, tracking, and visualization.
+An autonomous CTF-solving framework across crypto, forensics, pwn, reverse, web and stego. Deterministic solvers do the work, an optional LLM plans, and every flag is **verified against evidence**.
 
-**Focus**
-- Orbital data visualization
-- Tracking workflows
-- Backend and API integration
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Typer_CLI-FF6F61?style=flat-square&logo=gnubash&logoColor=white"/> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white"/>
 
-<a href="https://github.com/jayasuriyane04/vyomraksh-v1">
-  <img src="https://img.shields.io/badge/EXPLORE_PROJECT-181818?style=for-the-badge&logo=github&logoColor=white" alt="Explore VyomRaksh"/>
-</a>
+<a href="https://github.com/jayasuriyane04/FlagForge"><b>View repo →</b></a>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### CertifAI
+<sub>**MACHINE LEARNING · EXPLAINABLE AI**</sub>
+
+Physics-informed ML that estimates electromagnetic compatibility (EMC) risk, with SHAP explanations for every prediction.
+
+<img src="https://img.shields.io/badge/XGBoost-EB5B25?style=flat-square&logo=xgboost&logoColor=white"/> <img src="https://img.shields.io/badge/SHAP-7F5AF0?style=flat-square"/> <img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB"/>
+
+<a href="https://github.com/jayasuriyane04/CertifAI"><b>View repo →</b></a>
+
+</td>
+<td width="50%" valign="top">
+
+### Tarka
+<sub>**AI · EDTECH**</sub>
+
+Small-step maths and reading practice with deterministic grading, optional spoken teaching and AI-picked hints. An Intuvora initiative.
+
+<img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/EdTech-2CB67D?style=flat-square"/>
+
+<a href="https://github.com/jayasuriyane04/tarka-v3"><b>View repo →</b></a>
 
 </td>
 </tr>
 </table>
 
+<details>
+<summary><b>More projects</b></summary>
 <br/>
 
----
+| Project | What it does | Stack |
+|---|---|---|
+| **[VyomRaksh](https://github.com/jayasuriyane04/vyomraksh-v1)** | 3D orbital-awareness app with two-body propagation and collision-risk scoring | React · Three.js |
+| **[TinyWake](https://github.com/jayasuriyane04/tinywake-f1)** | Voice-console simulator for edge keyword spotting, with session history and WAV transcription | TypeScript · Speech |
+| **[Attendo](https://github.com/jayasuriyane04/Attendo)** | Single-file PWA that uses GPS geofencing to detect class arrivals from your timetable | PWA · Geolocation |
+| **Cricket Pressure Analytics** | Neural win-probability model (ROC-AUC 0.897) plus Empirical Bayes ratings over 200,999 IPL/T20I balls, for the Rajasthan Royals SupeRR Selector | Python · ML · Stats |
 
-### `03 / THE TOOLKIT`
+</details>
+
+<br/>
+
+## Toolkit
 
 <div align="center">
 
-**LANGUAGES**
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=python,java,js,ts,html,css&theme=dark" alt="Languages"/>
 
-<img src="https://skillicons.dev/icons?i=python,java,js,ts&theme=dark" alt="Python Java JavaScript TypeScript"/>
+**AI / ML**<br/>
+<img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow&theme=dark" alt="AI and ML"/>
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white" height="48"/>
+<img src="https://img.shields.io/badge/Ollama-111111?style=for-the-badge&logo=ollama&logoColor=white" height="48"/>
 
-<br/><br/>
+**Web & Backend**<br/>
+<img src="https://skillicons.dev/icons?i=fastapi,react,nextjs,angular,nodejs,express,tailwind,threejs&theme=dark" alt="Web and backend"/>
 
-**DEVELOPMENT**
-
-<img src="https://skillicons.dev/icons?i=angular,nodejs,express,html,css,sqlite&theme=dark" alt="Web development technologies"/>
-
-<br/><br/>
-
-**AI / SYSTEMS / TOOLS**
-
-<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,arduino,docker,linux,git,github&theme=dark" alt="AI systems and developer tools"/>
-
-<br/><br/>
-
-**WORKSPACE**
-
-<img src="https://skillicons.dev/icons?i=vscode,windows,ubuntu,vercel&theme=dark" alt="Development environment"/>
+**Data & DevOps**<br/>
+<img src="https://skillicons.dev/icons?i=postgres,sqlite,mongodb,docker,linux,git,github,vercel&theme=dark" alt="Data and DevOps"/>
 
 </div>
 
 <br/>
 
----
-
-### `04 / BUILDING INTUVORA`
+## Highlights
 
 <div align="center">
 
-## INTUVORA
-
-**Ideas deserve to become real things.**
-
-</div>
-
-I'm building **Intuvora**, an early-stage technology venture focused on exploring meaningful problems and developing AI-powered software products.
-
-It's where engineering meets product thinking — where I get to work not just on *how* something should be built, but *why* it should exist.
-
-Currently exploring **Tarka**, an AI-powered learning initiative.
-
-<div align="center">
-
-<a href="https://intuvora.in">
-  <img src="https://img.shields.io/badge/EXPLORE_INTUVORA-171717?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Intuvora"/>
-</a>
+| Open Source | Sports Analytics | Entrepreneurship | Leadership |
+|:---:|:---:|:---:|:---:|
+| GSSoC 2026 contributor | Rajasthan Royals SupeRR Selector S2 | Founder, Intuvora | VP, Dark Knights Chess Club |
 
 </div>
 
 <br/>
 
----
-
-### `05 / GITHUB ACTIVITY`
+## GitHub activity
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=jayasuriyane04&show_icons=true&hide_border=true&theme=github_dark&bg_color=00000000&title_color=E5E5E5&text_color=999999&icon_color=AAAAAA&rank_icon=github" height="165" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api?username=jayasuriyane04&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" height="165" alt="GitHub stats"/>
+<img src="https://streak-stats.demolab.com?user=jayasuriyane04&theme=tokyonight&hide_border=true" height="165" alt="GitHub streak"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jayasuriyane04&layout=compact&hide_border=true&theme=github_dark&bg_color=00000000&title_color=E5E5E5&text_color=999999&langs_count=6" height="165" alt="Most used repository languages"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=jayasuriyane04&bg_color=00000000&color=999999&line=888888&point=FFFFFF&area=true&area_color=555555&hide_border=true&custom_title=Contribution%20Activity" width="95%" alt="GitHub contribution activity"/>
+<img src="https://ghchart.rshah.org/7f5af0/jayasuriyane04" width="96%" alt="Contribution chart"/>
 
 </div>
 
-<sub>Activity widgets are provided by third-party services and may occasionally be unavailable.</sub>
-
 <br/>
 
----
-
-### `06 / LET'S CONNECT`
+## Let's connect
 
 <div align="center">
 
-### Good things usually start with a conversation.
+**Open to internships in AI/ML and software engineering.**
 
-Have an idea, an interesting project, or something worth discussing?
+<a href="https://jayasuriyane-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-7F5AF0?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+<a href="https://www.linkedin.com/in/jayasuriyane"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+<a href="https://intuvora.in"><img src="https://img.shields.io/badge/Intuvora-2CB67D?style=for-the-badge&logo=rocket&logoColor=white" alt="Intuvora"/></a>
 
-I'm always happy to connect with people who are curious, ambitious, and building things.
-
-<br/>
-
-<a href="https://github.com/jayasuriyane04">
-  <img src="https://img.shields.io/badge/GitHub-181818?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-</a>
-<a href="https://www.linkedin.com/in/jayasuriyane">
-  <img src="https://img.shields.io/badge/LinkedIn-181818?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-
-<br/><br/>
-
-**BUILD SOMETHING INTERESTING.**
-
-<br/>
-
-<sub>Designed with curiosity. Built one commit at a time.</sub>
+<sub>Designed with curiosity · built one commit at a time</sub>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:555555,50:303030,100:111111" width="100%" alt="Footer decoration"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:7f5af0,55:302b63,100:0f0c29" width="100%" alt="Footer"/>
