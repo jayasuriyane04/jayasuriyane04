@@ -31,7 +31,6 @@ I build AI systems end to end, from models and backends to interfaces and the sa
 - Building **[VoiceLayer](https://github.com/jayasuriyane04/sdk-toolkit)**, a secure voice-action SDK
 - Developing **[FlagForge](https://github.com/jayasuriyane04/FlagForge)**, an autonomous CTF solver
 - Open-source contributor, **GSSoC 2026**
-- Vice President, Dark Knights Chess Club
 
 > *Deterministic code does the real work; models assist, they don't improvise.*
 
@@ -125,7 +124,6 @@ Small-step maths and reading practice with deterministic grading, optional spoke
 | **[VyomRaksh](https://github.com/jayasuriyane04/vyomraksh-v1)** | 3D orbital-awareness app with two-body propagation and collision-risk scoring | React · Three.js |
 | **[TinyWake](https://github.com/jayasuriyane04/tinywake-f1)** | Voice-console simulator for edge keyword spotting, with session history and WAV transcription | TypeScript · Speech |
 | **[Attendo](https://github.com/jayasuriyane04/Attendo)** | Single-file PWA that uses GPS geofencing to detect class arrivals from your timetable | PWA · Geolocation |
-| **Cricket Pressure Analytics** | Neural win-probability model (ROC-AUC 0.897) plus Empirical Bayes ratings over 200,999 IPL/T20I balls, for the Rajasthan Royals SupeRR Selector | Python · ML · Stats |
 
 </details>
 
@@ -157,9 +155,9 @@ Small-step maths and reading practice with deterministic grading, optional spoke
 
 <div align="center">
 
-| Open Source | Sports Analytics | Entrepreneurship | Leadership |
-|:---:|:---:|:---:|:---:|
-| GSSoC 2026 contributor | Rajasthan Royals SupeRR Selector S2 | Founder, Intuvora | VP, Dark Knights Chess Club |
+| Open Source | Entrepreneurship |
+|:---:|:---:|
+| GSSoC 2026 contributor | Founder, Intuvora |
 
 </div>
 
