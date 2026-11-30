@@ -151,17 +151,6 @@ Small-step maths and reading practice with deterministic grading, optional spoke
 
 <br/>
 
-## Highlights
-
-<div align="center">
-
-| Open Source | Entrepreneurship |
-|:---:|:---:|
-| GSSoC 2026 contributor | Founder, Intuvora |
-
-</div>
-
-<br/>
 
 ## GitHub activity
 
